@@ -1,0 +1,40 @@
+{
+  "slides": [
+    {
+      "tipo": "capa",
+      "img": "img/real/zS3nwvUpg9A.jpg",
+      "texto": "O problema da sua\ncasa não é o\n*tamanho*.",
+      "grad": 0.55,
+      "grad_h": 680
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/DR2ZXxZpU1o.jpg",
+      "rotulo": "É a luz",
+      "texto": "que não *entra*."
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/2cfj0Y5ch00.jpg",
+      "rotulo": "É o canto",
+      "texto": "sem *função*."
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/4_gR8nkzeuQ.jpg",
+      "rotulo": "É o móvel",
+      "texto": "que *sobra*."
+    },
+    {
+      "tipo": "frase",
+      "img": "img/real/0bCeIwI729k.jpg",
+      "texto": "Casa pequena pede\nmenos coisas\ne mais *decisão*."
+    },
+    {
+      "tipo": "fecho",
+      "img": "img/real/AgK_XAqSbfk.jpg",
+      "texto": "Espaço bom é\no que *funciona*.",
+      "cta": "Salva pra sua reforma"
+    }
+  ]
+}

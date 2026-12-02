@@ -49,6 +49,7 @@ ${s.img ? `<div style="position:absolute;left:${M}px;bottom:${M + 40}px;width:42
 <div style="position:absolute;left:${M}px;right:${M}px;top:${M + 700 + 64}px">
  <div class="t" style="font-size:${s.tam || 72}px">${esc(s.texto)}</div>
  ${s.cta ? `<div style="margin-top:44px;padding-top:26px;border-top:1px solid ${CINZA};font:300 30px 'Inter Tight';display:flex;justify-content:space-between"><span>${esc(s.cta)}</span><span>→</span></div>` : ''}</div>
+${s.nota ? `<div style="position:absolute;left:${M}px;right:${M}px;bottom:96px;font:300 20px/1.4 'Inter Tight';color:${CINZA}">${esc(s.nota)}</div>` : ''}
 ${MK.logo ? `<img src="../${MK.logo}" style="position:absolute;left:${M - 60}px;bottom:-10px;height:230px;mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(closest-side,#000 62%,transparent 100%);mask-image:radial-gradient(closest-side,#000 62%,transparent 100%)">` : `<div class="r" style="position:absolute;left:${M}px;bottom:56px;font-size:16px">${esc(RODAPE)}</div>`}`,
 
   // Lista: pergunta/título no alto + opções em linhas finas (quiz, checklist). Foto opcional pequena à direita.
