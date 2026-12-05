@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "tipo": "capa",
+      "img": "img/real/QpRjfYmGtbk.jpg",
+      "texto": "Você tem a *chave*.\nMas tem o *papel*?",
+      "grad": 0.55,
+      "grad_h": 680
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/mTtTJE6SU78.jpg",
+      "rotulo": "Caso 1 · Escritura",
+      "texto": "Quando houve\n*compra e venda*."
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/7y3NYkYdwic.jpg",
+      "rotulo": "Caso 2 · Usucapião",
+      "texto": "Quando o *tempo*\nde posse prova."
+    },
+    {
+      "tipo": "frase",
+      "img": "img/real/x8l4lN6-xd0.jpg",
+      "texto": "Nos dois casos,\nsó é dono\nquem *registra*."
+    },
+    {
+      "tipo": "fecho",
+      "img": "img/real/pepI5KneFgQ.jpg",
+      "texto": "Qual é o\n*seu* caso?",
+      "cta": "Comente ESCRITURA ou USUCAPIÃO",
+      "nota": "Conteúdo educativo. Cada caso precisa de análise de um advogado."
+    }
+  ]
+}

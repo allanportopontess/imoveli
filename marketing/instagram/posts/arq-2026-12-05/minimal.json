@@ -1,0 +1,48 @@
+{
+  "slides": [
+    {
+      "tipo": "capa",
+      "img": "img/real/4QhDfdkzHUY.jpg",
+      "texto": "Toda usucapião\ncomeça do *zero*?",
+      "grad": 0.55,
+      "grad_h": 680
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/jy2q5tz7JUI.jpg",
+      "rotulo": "Toda vez",
+      "texto": "Planta. Memorial.\nChecklist. *De novo.*"
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/DowtEyavqsY.jpg",
+      "rotulo": "E o tempo",
+      "texto": "Horas montando o que\njá podia estar *pronto*."
+    },
+    {
+      "tipo": "frase",
+      "img": "img/real/mQiZnKwGXW0.jpg",
+      "texto": "Comece do\n*modelo*.\nAjuste ao caso."
+    },
+    {
+      "tipo": "lista",
+      "texto": "Dentro do *Kit PRO*:",
+      "itens": [
+        "plantas",
+        "memoriais",
+        "checklists",
+        "contratos",
+        "propostas",
+        "planilhas"
+      ],
+      "letras": false
+    },
+    {
+      "tipo": "fecho",
+      "img": "img/real/Fc9jeKBxlBI.jpg",
+      "texto": "Menos retrabalho.\nMais *entrega*.",
+      "cta": "Link na bio",
+      "nota": "Material de apoio técnico. Não substitui a análise de um advogado."
+    }
+  ]
+}
