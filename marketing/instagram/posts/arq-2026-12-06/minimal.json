@@ -1,0 +1,28 @@
+{
+  "slides": [
+    {
+      "tipo": "capa",
+      "img": "img/real/JbYLsnOaMVI.jpg",
+      "texto": "Domingo é dia\nde abrir\na *janela*.",
+      "grad": 0.55,
+      "grad_h": 680
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/1q2TWQyEdAU.jpg",
+      "rotulo": "Truque antigo",
+      "texto": "Uma janela pro ar *entrar*.\nOutra pra *sair*."
+    },
+    {
+      "tipo": "frase",
+      "img": "img/real/IzG2qDWP-XM.jpg",
+      "texto": "Antes do\nar‑condicionado,\na *arquitetura*."
+    },
+    {
+      "tipo": "fecho",
+      "img": "img/real/0bCeIwI729k.jpg",
+      "texto": "Qual é o cômodo\nmais *fresco*\nda sua casa?",
+      "cta": "Conta aqui 👇"
+    }
+  ]
+}

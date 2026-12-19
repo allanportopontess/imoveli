@@ -1,0 +1,40 @@
+{
+  "slides": [
+    {
+      "tipo": "capa",
+      "img": "img/real/4G6DOKSwO8U.jpg",
+      "texto": "Por que esse prédio faz *todo mundo* parar?",
+      "grad": 0.55,
+      "grad_h": 680
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/RFDP7_80v5A.jpg",
+      "rotulo": "Segredo 1",
+      "texto": "Uma forma que *ninguém esquece*."
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/0mXdghvJ61U.jpg",
+      "rotulo": "Segredo 2",
+      "texto": "Sombra que vira *desenho*."
+    },
+    {
+      "tipo": "foto",
+      "img": "img/real/fpsUex--kes.jpg",
+      "rotulo": "Segredo 3",
+      "texto": "Repetição que cria *ritmo*."
+    },
+    {
+      "tipo": "frase",
+      "img": "img/real/DqV7R-iU4-I.jpg",
+      "texto": "Arquitetura boa vira cenário. E *propaganda de graça*."
+    },
+    {
+      "tipo": "fecho",
+      "img": "img/real/ItvVUpgac0o.jpg",
+      "texto": "Qual prédio da sua cidade você *fotografaria*?",
+      "cta": "Conta aqui 👇"
+    }
+  ]
+}
